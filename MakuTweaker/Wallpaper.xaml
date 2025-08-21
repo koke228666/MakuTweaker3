@@ -1,0 +1,45 @@
+<Page
+	x:Class="MakuTweakerNew.Wallpaper" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:local="clr-namespace:MakuTweakerNew" xmlns:controls="clr-namespace:MicaWPF.Controls;assembly=MicaWPF" xmlns:ui="http://schemas.modernwpf.com/2019"
+	Title="Desktop" Width="509">
+    <Grid Width="509">
+        <StackPanel>
+            <TextBlock
+				x:Name="label"
+				HorizontalAlignment="Left"
+				Margin="24,11,0,0"
+				TextWrapping="Wrap"
+				Text="Wallpaper"
+				VerticalAlignment="Top"
+				FontSize="32"
+				FontFamily="Segoe UI Semibold" />
+            <Button
+				x:Name="wallButton"
+                Content="Set cool wallpaper"
+                Width="222"
+                Height="81"
+                FontSize="18"
+				Margin="24,14,0,0" Click="wallButton_Click"/>
+        </StackPanel>
+        <Grid>
+            <TextBlock
+				x:Name="label2"
+				HorizontalAlignment="Left"
+				Margin="298,75,0,0"
+				TextWrapping="Wrap"
+				Text="Magic tags"
+				VerticalAlignment="Top"
+				FontSize="16"
+				FontFamily="Segoe UI" />
+            <TextBox Height="16" Margin="298,101,0,0" Name="magicTags" VerticalAlignment="Top" HorizontalAlignment="Left" Width="211" />
+            <TextBlock
+                x:Name="label3"
+                HorizontalAlignment="Left"
+                Margin="298,133,0,0"
+                TextWrapping="Wrap"
+                Text="A new Wallpaper technology!"
+                VerticalAlignment="Top"
+                FontSize="10"
+                FontFamily="Segoe UI Light" />
+        </Grid>
+    </Grid>
+</Page>
